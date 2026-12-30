@@ -1,4 +1,4 @@
-# 🚀 TruthCheck – AI Text Credibility Analyzer
+🚀 TruthCheck – AI Text Credibility Analyzer
 
 ### An NLP-Based Application for Analyzing Textual Patterns and Language Caution
 
