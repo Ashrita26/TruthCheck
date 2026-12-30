@@ -1,14 +1,14 @@
-🚀 TruthCheck – AI Text Credibility Analyzer
+```🚀 TruthCheck – AI Text Credibility Analyzer ```
 
-### An NLP-Based Application for Analyzing Textual Patterns and Language Caution
+An NLP-Based Application for Analyzing Textual Patterns and Language Caution
 
-## 🌐 Live Demo
+🌐 Live Demo
 
-**Try the application here:**
+Try the application here:
 
 👉 https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/
 
-## 📌 About the Project
+📌 About the Project
 
 TruthCheck is a Natural Language Processing (NLP)-based application designed to analyze textual content and identify language patterns that may require closer attention.
 
@@ -18,7 +18,7 @@ It generates a Language Caution Score based on selected textual indicators and p
 
 The main objective is to demonstrate how NLP techniques can help users understand the tone and language characteristics of digital content.
 
-## 🎯 Project Objectives
+🎯 Project Objectives
 
 - Analyze the sentiment and emotional tone of text.
 - Extract important keywords from user input.
@@ -27,7 +27,7 @@ The main objective is to demonstrate how NLP techniques can help users understan
 - Calculate a Language Caution Score.
 - Present the analysis through an interactive dashboard.
 
-## ✨ Key Features
+✨ Key Features
 
 ### 1. Sentiment Analysis
 Analyzes the emotional tone of the input text and classifies it as positive, negative, or neutral using VADER.
