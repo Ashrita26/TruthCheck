@@ -7,7 +7,7 @@
 
 **Try the application here:**
 
-👉 [Launch TruthCheck](https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/)
+👉 https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/
 
 ---
 
