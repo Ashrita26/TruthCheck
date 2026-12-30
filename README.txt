@@ -152,4 +152,46 @@ The application will open in your browser.
 
 **Project Name:** TruthCheck – AI Text Credibility Analyzer
 
-**Domain:**
+📊 Project Domain
+
+Artificial Intelligence | Natural Language Processing | Text Analytics
+
+⚠️ Limitations
+
+The application does not verify factual claims or determine whether information is true or false.
+
+The Language Caution Score is based on predefined linguistic indicators.
+
+VADER is primarily designed for English-language sentiment analysis.
+
+Sarcasm, context, and complex linguistic expressions may not always be interpreted correctly.
+
+Keyword extraction is a basic TF-IDF demonstration.
+
+🔮 Future Enhancements
+
+Integration of advanced transformer-based NLP models.
+
+Improved contextual sentiment analysis.
+
+Support for multiple languages.
+
+Integration with reliable fact-checking sources.
+
+Improved keyword extraction using larger text datasets.
+
+👩‍💻 Project Information
+
+Project Name: TruthCheck – AI Text Credibility Analyzer
+
+Domain: Natural Language Processing
+
+Framework: Streamlit
+
+Programming Language: Python
+
+💡 Conclusion
+
+TruthCheck demonstrates how Natural Language Processing can be used to analyze textual patterns and understand the language characteristics of digital content.
+
+Analyze the language. Understand the patterns. Think before you trust.
