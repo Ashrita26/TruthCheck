@@ -1,114 +1,155 @@
-# TruthCheck – AI Text Credibility Analyzer
+# 🚀 TruthCheck – AI Text Credibility Analyzer
 
 ### Analyze. Verify. Trust.
 
-🔗 **Live Application:** https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/
+<p align="center">
+  <a href="https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Try%20TruthCheck-6C63FF?style=for-the-badge" alt="Live Demo">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit" alt="Streamlit">
+</p>
+
+---
+
+## 🌐 Live Application
+
+**Try the application here:**
+
+👉 https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/
 
 ## 📌 About the Project
 
-TruthCheck is a Python-based Natural Language Processing (NLP) application designed to analyze written content and identify sentiment, important keywords, and selected linguistic patterns.
+TruthCheck is an AI-based text analysis application developed using **Python and Natural Language Processing (NLP)**.
 
-The application helps users understand the language and emotional tone behind a paragraph, news article, product review, or social media post through an interactive dashboard.
+It analyzes user-provided text to identify sentiment, extract important keywords, and detect selected linguistic patterns such as emotional words, absolute expressions, excessive uppercase usage and repeated exclamation marks.
 
-## 🎯 Project Objectives
+The application presents these insights through an interactive dashboard.
 
-- Analyze the sentiment of user-provided text.
-- Identify important keywords using TF-IDF.
-- Detect predefined emotional and absolute expressions.
-- Identify uppercase usage and repeated exclamation marks.
-- Generate a Language Caution Score based on selected linguistic patterns.
-- Present the results through an interactive dashboard.
+## 🎯 Objectives
 
-## ⚙️ Technologies Used
+- Analyze the sentiment of written content.
+- Extract important keywords using TF-IDF.
+- Identify predefined emotional words.
+- Detect absolute expressions and exaggerated language patterns.
+- Calculate a Language Caution Score.
+- Display results through an interactive dashboard.
 
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| Streamlit | Interactive web interface |
-| NLTK | Natural Language Processing |
-| VADER | Sentiment analysis |
-| Scikit-learn | TF-IDF keyword extraction |
-| Pandas | Data processing |
-| Plotly | Data visualization |
+## ✨ Features
 
-## 🚀 Key Features
+### 1. Sentiment Analysis
+Classifies text into three categories:
+- 😊 Positive
+- 😐 Neutral
+- 😞 Negative
 
-**1. Sentiment Analysis**
+### 2. Keyword Extraction
+Uses TF-IDF (Term Frequency–Inverse Document Frequency) to identify relevant words and phrases.
 
-Classifies text into:
-- Positive
-- Negative
-- Neutral
-
-**2. Keyword Extraction**
-
-Uses TF-IDF to identify relevant words and phrases from the submitted text.
-
-**3. Language Pattern Detection**
-
-Identifies:
+### 3. Language Pattern Detection
+Detects:
 - Emotional words
 - Absolute expressions
 - Excessive uppercase usage
 - Repeated exclamation marks
 
-**4. Language Caution Score**
+### 4. Language Caution Score
+Generates a score based on selected linguistic patterns to help users identify text that may deserve closer attention.
 
-Generates a score based on the detected language patterns to help users identify text that may deserve closer attention.
+### 5. Interactive Dashboard
+Provides:
+- Analysis metrics
+- Sentiment visualization
+- Extracted keywords
+- Language pattern insights
+- Downloadable analysis report
 
-**5. Interactive Dashboard**
+## 🛠️ Technologies Used
 
-Displays analysis results, sentiment visualization, extracted keywords, and a downloadable report.
+| Technology | Purpose |
+|:---|:---|
+| Python | Core programming language |
+| Streamlit | Interactive user interface |
+| NLTK | Natural Language Processing |
+| VADER | Sentiment analysis |
+| Scikit-learn | TF-IDF keyword extraction |
+| Pandas | Data processing |
+| Plotly | Interactive visualizations |
 
-## 🏗️ Project Workflow
+## 🔄 Project Workflow
 
-1. User enters text into the application.
-2. Text is preprocessed.
-3. VADER performs sentiment analysis.
-4. TF-IDF extracts keywords.
-5. Language patterns are identified.
-6. A Language Caution Score is calculated.
-7. Results are displayed on the Streamlit dashboard.
+```text
+       User Input
+           |
+           v
+    Text Preprocessing
+           |
+           v
+   +-------+--------+
+   |       |        |
+   v       v        v
+Sentiment  TF-IDF  Language
+Analysis   Keywords Pattern Detection
+   |       |        |
+   +-------+--------+
+           |
+           v
+  Language Caution Score
+           |
+           v
+   Streamlit Dashboard
+           |
+           v
+     Analysis Report
+```
 
-## 💻 Run Locally
+## 💻 Installation and Execution
 
-Clone the repository:
+Follow these steps to run TruthCheck locally.
+
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/TruthCheck.git
 ```
 
-Navigate to the project directory:
+**Step 2: Navigate to the project folder**
 
 ```bash
 cd TruthCheck
 ```
 
-Create a virtual environment:
+**Step 3: Create a virtual environment**
 
 ```bash
 python -m venv venv
 ```
 
-Activate the environment on Windows:
+**Step 4: Activate the virtual environment**
+
+For Windows:
 
 ```bash
 venv\Scripts\activate
 ```
 
-Install dependencies:
+**Step 5: Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+**Step 6: Run the application**
 
 ```bash
 streamlit run app.py
 ```
 
-## 📂 Project Structure
+The application will open at:
+
+`http://localhost:8501`
+
+## 📁 Project Structure
 
 ```text
 TruthCheck/
@@ -121,26 +162,29 @@ TruthCheck/
 
 ## ⚠️ Limitations
 
-- TruthCheck does not independently verify factual claims.
-- It does not determine whether news or information is true or false.
+- The application does not independently verify factual claims.
+- It does not determine whether information is true or false.
 - The caution score is based on predefined linguistic rules.
 - Sentiment analysis primarily supports English text.
-- Sarcasm and complex contextual meanings may not be identified accurately.
+- Sarcasm and complex contextual meanings may not be detected accurately.
 
-**Note:** A high Language Caution Score does not mean that the text is fake or misleading. It only indicates the presence of selected language patterns.
+**Important:** A high Language Caution Score does not mean that the text is fake or misleading. It only indicates the presence of selected language patterns.
 
 ## 🔮 Future Enhancements
 
 - Multilingual text analysis.
 - Transformer-based sentiment analysis.
 - Integration with trusted fact-checking sources.
-- PDF and document upload support.
-- Improved keyword extraction using larger text collections.
+- PDF and DOCX document upload support.
+- Improved keyword extraction using larger datasets.
+- Highlighting detected language patterns within text.
 
-## 👩‍💻 Project Domain
+## 🎓 Project Domain
 
-Artificial Intelligence | Natural Language Processing | Text Analytics
+**Artificial Intelligence | Natural Language Processing | Text Analytics**
 
 ---
+
+### Made with Python and Streamlit ❤️
 
 **TruthCheck – Analyze. Verify. Trust.**
