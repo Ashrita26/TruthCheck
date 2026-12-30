@@ -2,10 +2,6 @@
 
 ### An NLP-Based Application for Analyzing Textual Patterns and Language Caution
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/)
-[![Python](https://img.shields.io/badge/Python-3.x-blue)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)](https://streamlit.io/)
-
 ## 🌐 Live Demo
 
 **Try the application here:**
