@@ -1,80 +1,146 @@
-TRUTHCHECK - AI TEXT CREDIBILITY ANALYZER
-=========================================
+# TruthCheck – AI Text Credibility Analyzer
 
-Offline-ready Python + Streamlit mini-project.
+### Analyze. Verify. Trust.
 
-FOLDER CONTENTS
----------------
-app.py             - Complete Streamlit web app (NLTK VADER, Scikit-learn, Pandas, Plotly)
-offline_engine.py  - Bonus zero-dependency Python 3 analyzer (no pip install needed)
-test_truthcheck.py - Quick test script verifying all 3 sample test cases
-requirements.txt   - Python libraries required for app.py
-.gitignore         - Keeps virtual environments and cache files out of Git
+🔗 **Live Application:** https://truthcheck-gw7ytvkbvavuppttt5sgu7.streamlit.app/
 
+## 📌 About the Project
 
-1. LOCAL SETUP (VS CODE + POWERSHELL ON WINDOWS)
-------------------------------------------------
-Open the TruthCheck folder in VS Code, open Terminal, and run:
+TruthCheck is a Python-based Natural Language Processing (NLP) application designed to analyze written content and identify sentiment, important keywords, and selected linguistic patterns.
 
-    python -m venv venv
-    .\venv\Scripts\Activate.ps1
+The application helps users understand the language and emotional tone behind a paragraph, news article, product review, or social media post through an interactive dashboard.
 
-If PowerShell blocks script execution:
+## 🎯 Project Objectives
 
-    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-    .\venv\Scripts\Activate.ps1
+- Analyze the sentiment of user-provided text.
+- Identify important keywords using TF-IDF.
+- Detect predefined emotional and absolute expressions.
+- Identify uppercase usage and repeated exclamation marks.
+- Generate a Language Caution Score based on selected linguistic patterns.
+- Present the results through an interactive dashboard.
 
-Install packages once (requires internet only during installation):
+## ⚙️ Technologies Used
 
-    python -m pip install --upgrade pip
-    pip install -r requirements.txt
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Streamlit | Interactive web interface |
+| NLTK | Natural Language Processing |
+| VADER | Sentiment analysis |
+| Scikit-learn | TF-IDF keyword extraction |
+| Pandas | Data processing |
+| Plotly | Data visualization |
 
-Download NLTK's VADER dictionary once so the app runs completely offline after:
+## 🚀 Key Features
 
-    python -m nltk.downloader vader_lexicon
+**1. Sentiment Analysis**
 
+Classifies text into:
+- Positive
+- Negative
+- Neutral
 
-2. LOCAL SETUP (macOS / Linux)
-------------------------------
-    python3 -m venv venv
-    source venv/bin/activate
-    pip install -r requirements.txt
-    python3 -m nltk.downloader vader_lexicon
+**2. Keyword Extraction**
 
+Uses TF-IDF to identify relevant words and phrases from the submitted text.
 
-3. RUN THE STREAMLIT APP (OFFLINE)
-----------------------------------
-    streamlit run app.py
+**3. Language Pattern Detection**
 
-Open in your browser:
+Identifies:
+- Emotional words
+- Absolute expressions
+- Excessive uppercase usage
+- Repeated exclamation marks
 
-    http://localhost:8501
+**4. Language Caution Score**
 
-To stop the app, press CTRL + C in the terminal.
+Generates a score based on the detected language patterns to help users identify text that may deserve closer attention.
 
+**5. Interactive Dashboard**
 
-4. RUN WITH ZERO DEPENDENCIES (OPTIONAL)
-----------------------------------------
-If you do not want to install any packages yet, run:
+Displays analysis results, sentiment visualization, extracted keywords, and a downloadable report.
 
-    python test_truthcheck.py
-    python offline_engine.py
+## 🏗️ Project Workflow
 
+1. User enters text into the application.
+2. Text is preprocessed.
+3. VADER performs sentiment analysis.
+4. TF-IDF extracts keywords.
+5. Language patterns are identified.
+6. A Language Caution Score is calculated.
+7. Results are displayed on the Streamlit dashboard.
 
-5. PUBLISH ONLINE LATER (FREE VIA STREAMLIT COMMUNITY CLOUD)
-------------------------------------------------------------
-1. Push this TruthCheck folder (app.py, requirements.txt, .gitignore) to a GitHub repository.
-2. Sign in to https://share.streamlit.io with GitHub.
-3. Click "Create app", choose your repo, and set Main file path to: app.py
-4. Click Deploy. Your app will be live on a public URL.
+## 💻 Run Locally
 
+Clone the repository:
 
-IMPORTANT LIMITATION
---------------------
-TruthCheck does NOT verify whether a statement is factually true or false.
-Its Language Caution Score only summarizes detected language signals:
-- Emotional words (5 pts each, max 30)
-- Absolute expressions (4 pts each, max 20)
-- Excessive uppercase letters (>25%: 15 pts)
-- Repeated exclamation marks (3 or more: 10 pts)
-Higher score = more caution signals detected (0-100).
+```bash
+git clone https://github.com/YOUR_USERNAME/TruthCheck.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd TruthCheck
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the environment on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## 📂 Project Structure
+
+```text
+TruthCheck/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## ⚠️ Limitations
+
+- TruthCheck does not independently verify factual claims.
+- It does not determine whether news or information is true or false.
+- The caution score is based on predefined linguistic rules.
+- Sentiment analysis primarily supports English text.
+- Sarcasm and complex contextual meanings may not be identified accurately.
+
+**Note:** A high Language Caution Score does not mean that the text is fake or misleading. It only indicates the presence of selected language patterns.
+
+## 🔮 Future Enhancements
+
+- Multilingual text analysis.
+- Transformer-based sentiment analysis.
+- Integration with trusted fact-checking sources.
+- PDF and document upload support.
+- Improved keyword extraction using larger text collections.
+
+## 👩‍💻 Project Domain
+
+Artificial Intelligence | Natural Language Processing | Text Analytics
+
+---
+
+**TruthCheck – Analyze. Verify. Trust.**
